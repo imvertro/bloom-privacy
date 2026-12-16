@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Bloom – Free Offline Block Puzzle for iPhone | 500 Levels</title>
+  <meta name="description" content="Play Bloom, a free block puzzle game for iPhone. Clear rows and columns across 500 levels, offline and at your own pace. No ads, no timers, unlimited undo.">
+  <meta name="theme-color" content="#090f20">
+  <meta name="apple-itunes-app" content="app-id=6846838420">
+  <link rel="canonical" href="https://imvertro.github.io/bloom-privacy/play/">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://imvertro.github.io/bloom-privacy/play/">
+  <meta property="og:title" content="Bloom – Block puzzles, at your pace.">
+  <meta property="og:description" content="500 levels. No ads. No timers. Try a puzzle in your browser or download Bloom for free on iPhone.">
+  <meta property="og:image" content="https://imvertro.github.io/bloom-privacy/play/bloom.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Bloom for iPhone with colorful puzzle pieces on an 8 by 8 board">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/dm-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"MobileApplication",
+    "name":"Bloom - A Block Puzzle Game",
+    "url":"https://imvertro.github.io/bloom-privacy/play/",
+    "image":"https://imvertro.github.io/bloom-privacy/play/bloom.jpg",
+    "author":{"@type":"Person","name":"Jeff Bellmore"},
+    "description":"An offline block puzzle for iPhone with 500 levels across 20 chapters, no timers, no ads and unlimited undo.",
+    "applicationCategory":"GameApplication",
+    "genre":"Puzzle",
+    "operatingSystem":"iOS 18.0 or later",
+    "downloadUrl":"https://apps.apple.com/us/app/bloom-a-block-puzzle-game/id6846838420",
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+  }
+  </script>
+  <script src="bloom.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 32 32" stroke="none" fill="currentColor">
+      <rect width="14.8" height="14.8" rx="2.8"/><rect x="17.2" width="14.8" height="14.8" rx="2.8"/>
+      <rect y="17.2" width="14.8" height="14.8" rx="2.8"/><rect x="17.2" y="17.2" width="14.8" height="14.8" rx="2.8"/>
+    </symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="5" y="1.5" width="14" height="21" rx="3"/><path d="M11 19.3h2"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.6Q6 2.6 7.8 3.7L20 11q1.6 1 0 2L7.8 20.3Q6 21.4 6 19.4Z"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="wifi" viewBox="0 0 24 24"><path d="m2 2 20 20M1.5 8A16 16 0 0 1 5 5.9M9.4 4.2A16 16 0 0 1 22.5 8M4.8 12.2A11 11 0 0 1 9 10M14.5 9.8q2.3.5 4.7 2.4M8.4 16.1Q12 13 15.6 16.1"/><circle cx="12" cy="20" r=".7" fill="currentColor"/></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="M3 10h11a6 6 0 0 1 0 12h-3M9 4l-6 6 6 6"/></symbol>
+    <symbol id="infinity" viewBox="0 0 24 24"><path d="M12 12c-2-3-4-5.4-6.3-5.4-6.2 0-6.2 10.8 0 10.8 4.7 0 7.9-10.8 12.6-10.8 6.2 0 6.2 10.8 0 10.8-2.3 0-4.3-2.4-6.3-5.4Z"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M10 4c1 6 2.5 8 8 9-5.5 1-7 3-8 9-1-6-2.5-8-8-9 5.5-1 7-3 8-9ZM19 1v6m-3-3h6"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M10 2h4l.7 2.7 2 .9 2.4-1.3 2.6 3.6-2 2V14l2 2-2.6 3.7-2.4-1.3-2 .9L14 22h-4l-.7-2.7-2-.9-2.4 1.3L2.3 16l2-2V10l-2-2 2.6-3.7 2.4 1.3 2-.9Z"/></symbol>
+  </svg>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="cover">
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="Bloom home"><svg aria-hidden="true"><use href="#logo"/></svg>Bloom</a>
+      <nav aria-label="Main">
+        <a href="#how">How to play</a><a href="#faq">FAQ</a><a href="../#support">Support</a>
+      </nav>
+      <a class="store-link" href="https://apps.apple.com/us/app/bloom-a-block-puzzle-game/id6846838420">App Store <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </header>
+    <main class="wrap" id="content">
+      <section class="hero" aria-labelledby="headline">
+        <div class="copy">
+          <h1 id="headline">Block puzzles,<br><span>at your pace.</span></h1>
+          <p>Find the perfect fit in Bloom, a relaxing block puzzle game for iPhone. No ads. No timers. Just you and the board.</p>
+          <div class="actions">
+            <a class="cta" href="https://apps.apple.com/us/app/bloom-a-block-puzzle-game/id6846838420"><svg aria-hidden="true"><use href="#phone"/></svg>Download for iPhone</a>
+            <button type="button" class="try" data-open hidden><svg aria-hidden="true"><use href="#play"/></svg>Try a puzzle</button>
+          </div>
+          <div class="availability">Free on the App Store <span>·</span> iOS 18 or later</div>
+        </div>
+        <div class="art" role="img" aria-label="Illustration of Bloom on iPhone with colorful pieces on an eight-by-eight puzzle board">
+          <div class="stars" aria-hidden="true"></div>
+          <div class="orbit"></div><div class="orbit small"></div>
+          <div class="device" aria-hidden="true">
+            <div class="screen">
+              <div class="system"><b>9:41</b><i></i>
+                <svg viewBox="0 0 64 16" fill="currentColor" stroke="none">
+                  <path d="M1 14V9h3v5zm5 0V7h3v7zm5 0V4h3v10zm5 0V1h3v13zM22 5q9-8 18 0l-2 2q-7-6-14 0zm3 4q6-6 12 0l-2 2q-4-4-8 0zm3 3q3-3 6 0l-3 3z"/>
+                  <rect x="43" y="3" width="18" height="10" rx="2" stroke="currentColor" stroke-width="1" fill="none"/><rect x="44.5" y="4.5" width="15" height="7" rx="1"/><path d="M63 6h1v4h-1z"/>
+                </svg>
+              </div>
+              <div class="phone-top"><svg><use href="#logo"/></svg>Bloom<span><svg><use href="#logo"/></svg>Levels</span><svg><use href="#cog"/></svg></div>
+              <div class="score"><div><small>DEWDROP</small>Level 8</div><b>0 / 1 line</b></div>
+              <div class="board" id="preview">
+                <!-- The still board remains visible without JavaScript. -->
+                <i class="m"></i><i class="m"></i><i></i><i></i><i></i><i></i><i class="v"></i><i class="v"></i>
+                <i class="m"></i><i class="m"></i><i></i><i class="a"></i><i></i><i></i><i class="v"></i><i class="v"></i>
+                <i></i><i></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i><i></i><i></i>
+                <i></i><i class="c"></i><i class="c"></i><i></i><i></i><i></i><i></i><i class="m"></i>
+                <i class="c"></i><i class="c"></i><i></i><i class="v"></i><i class="v"></i><i></i><i class="m"></i><i class="m"></i>
+                <i class="a"></i><i class="a"></i><i class="a"></i><i class="v"></i><i></i><i></i><i class="c"></i><i class="c"></i>
+                <i></i><i></i><i class="v"></i><i class="v"></i><i></i><i class="c"></i><i class="c"></i><i></i>
+                <i class="m"></i><i class="m"></i><i></i><i></i><i></i><i class="a"></i><i class="a"></i><i class="a"></i>
+              </div>
+              <div class="tray">
+                <span><i class="shape corner m"></i></span>
+                <span><i class="shape bar a"></i></span>
+                <span><i class="shape square v"></i></span>
+              </div>
+              <div class="instruction">Clear full rows and columns</div>
+              <div class="phone-bottom"><span><svg><use href="#undo"/></svg> Undo</span><b>8 left</b><span><svg><use href="#again"/></svg> Restart</span></div>
+            </div>
+          </div>
+          <img class="piece mint" src="mint.webp" width="257" height="316" alt="">
+          <img class="piece lilac" src="lilac.webp" width="364" height="307" alt="">
+          <img class="piece peach" src="peach.webp" width="434" height="258" alt="">
+        </div>
+      </section>
+      <ul class="benefits" aria-label="Bloom features">
+        <li><svg aria-hidden="true"><use href="#layers"/></svg>500 levels</li>
+        <li><svg aria-hidden="true"><use href="#spark"/></svg>20 chapters</li>
+        <li><svg aria-hidden="true"><use href="#wifi"/></svg>Play offline</li>
+        <li><svg aria-hidden="true"><use href="#infinity"/></svg>Unlimited undo</li>
+      </ul>
+    </main>
+  </div>
+  <section class="wrap guide" id="how" aria-labelledby="how-heading">
+    <div class="section-title">
+      <h2 id="how-heading">How to play</h2>
+      <button type="button" class="try" data-open hidden><svg aria-hidden="true"><use href="#play"/></svg>Try a puzzle</button>
+    </div>
+    <ol>
+      <li>
+        <div class="example pick" aria-hidden="true"><i class="shape corner m"></i><i class="shape bar a"></i><i class="shape square v"></i></div>
+        <h3>Pick a piece</h3>
+        <p>Choose one of three shapes. Look for a spot on the 8×8 board where all its blocks will fit.</p>
+      </li>
+      <li>
+        <div class="example fit" aria-hidden="true"><div class="mini"><i></i><i></i><i class="c"></i><i></i><i class="v"></i><i></i>
+                <i class="c"></i><i class="c"></i><i class="c"></i><i class="v"></i><i class="v"></i><i></i>
+                <i class="m"></i><i></i><i class="h"></i><i></i><i></i><i class="a"></i>
+                <i class="m"></i><i class="m"></i><i class="h"></i><i class="h"></i><i class="a"></i><i class="a"></i>
+                <i></i><i></i><i class="v"></i><i class="a"></i><i class="a"></i><i class="a"></i></div></div>
+        <h3>Place it on the grid</h3>
+        <p>Drag the piece into place. Changed your mind? Undo a move as many times as you like.</p>
+      </li>
+      <li>
+        <div class="example clear" aria-hidden="true"><div class="mini"><i></i><i></i><i class="e"></i><i></i><i class="v"></i><i></i>
+                <i class="c"></i><i class="c"></i><i class="e"></i><i class="v"></i><i class="v"></i><i></i>
+                <i class="m"></i><i></i><i class="e"></i><i></i><i></i><i class="a"></i>
+                <i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i>
+                <i></i><i></i><i class="e"></i><i class="a"></i><i class="a"></i><i class="a"></i></div></div>
+        <h3>Clear the lines</h3>
+        <p>Fill a row or column to clear it. Place a block where two nearly complete lines meet to clear both at once.</p>
+      </li>
+    </ol>
+  </section>
+  <section class="wrap faq" id="faq" aria-labelledby="faq-heading">
+    <div>
+      <h2 id="faq-heading">Questions?</h2>
+      <p>Need a hand? <a href="../#support">Contact support <svg aria-hidden="true"><use href="#out"/></svg></a></p>
+    </div>
+    <div>
+      <details><summary>Is Bloom free to play?</summary><p>Yes. Bloom is free to download and play on iPhone, with no ads to interrupt your puzzles.</p></details>
+      <details><summary>Can I play without Wi-Fi?</summary><p>Yes. Once you’ve downloaded Bloom, you can play all 500 levels offline. You don’t need an account to play.</p></details>
+      <details><summary>Can I come back to a puzzle later?</summary><p>Yes. Bloom saves your board and progress automatically on your iPhone. There’s no timer, so you can pick up where you left off.</p></details>
+      <details><summary>How many levels are there?</summary><p>There are 500 levels in 20 chapters. The puzzles get trickier as you work your way from Dewdrop to Full Bloom.</p></details>
+      <details><summary>Which devices can I play on?</summary><p>Bloom is designed for iPhone and requires iOS 18.0 or later.</p></details>
+    </div>
+  </section>
+  <footer class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top"><svg aria-hidden="true"><use href="#logo"/></svg>Bloom</a>
+    <span>© 2026 Jeff Bellmore</span>
+    <a href="../">Privacy Policy</a>
+    <a href="../#support">Support</a>
+    <a class="store-link" href="https://apps.apple.com/us/app/bloom-a-block-puzzle-game/id6846838420">App Store <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </footer>
+
+  <dialog id="demo" aria-labelledby="demo-title" aria-describedby="demo-help">
+    <div class="demo-top"><span><svg aria-hidden="true"><use href="#logo"/></svg>Bloom</span><button type="button" id="dismiss" aria-label="Close puzzle" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <h2 id="demo-title">Clear one line</h2>
+    <p id="demo-help">Pick a piece and tap where its top left block goes, or drag it onto the board.</p>
+    <div id="practice" class="board" role="group" aria-label="Practice board. Use arrow keys to move, then press Enter to place."></div>
+    <div id="options" class="tray" role="group" aria-label="Pick a piece"></div>
+    <p id="message" role="status"></p>
+    <div class="demo-actions">
+      <button type="button" id="undo-move"><svg aria-hidden="true"><use href="#undo"/></svg>Undo</button>
+      <button type="button" id="reset"><svg aria-hidden="true"><use href="#again"/></svg>Restart</button>
+    </div>
+    <a class="cta" href="https://apps.apple.com/us/app/bloom-a-block-puzzle-game/id6846838420">Get Bloom for iPhone <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </dialog>
+</body>
+</html>
